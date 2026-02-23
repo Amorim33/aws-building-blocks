@@ -1,0 +1,22 @@
+{
+  "name": "aws-building-blocks",
+  "module": "index.ts",
+  "type": "module",
+  "scripts": {
+    "build": "bunx tsc --noEmit",
+    "test": "bun test --preload ./test/preload.ts",
+    "check:examples": "bunx tsc --noEmit -p examples/tsconfig.json",
+    "examples:website": "bun run check:examples",
+    "examples:worker": "bun run check:examples",
+    "examples:full": "bun run check:examples"
+  },
+  "devDependencies": {
+    "@types/bun": "latest",
+    "@types/node": "^25.3.0",
+    "typescript": "^5.9.2"
+  },
+  "dependencies": {
+    "@pulumi/aws": "^7.20.0",
+    "@pulumi/pulumi": "^3.223.0"
+  }
+}

@@ -1,0 +1,4 @@
+name: aws-building-blocks-website
+runtime: nodejs
+description: Example WebsiteDeployment stack
+main: src/index.ts

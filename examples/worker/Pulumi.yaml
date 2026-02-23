@@ -1,0 +1,4 @@
+name: aws-building-blocks-worker
+runtime: nodejs
+description: Example WorkerTaskDeployment stack
+main: src/index.ts

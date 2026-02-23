@@ -1,0 +1,4 @@
+name: aws-building-blocks-full-stack
+runtime: nodejs
+description: Example full stack using all building blocks
+main: src/index.ts
